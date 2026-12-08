@@ -277,3 +277,120 @@ footer li a:hover{color:var(--gold-2)}
 a.map{display:block;transition:box-shadow .2s}
 a.map:hover{box-shadow:var(--shadow)}
 .map .map-cta{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap}
+
+/* ===== mobile polish (2026-12-08) ===== */
+.pv-short,.m-only{display:none}
+@media (max-width:860px){
+  .map{min-height:220px}
+}
+@media (max-width:560px){
+  section{padding:48px 0}
+  h2{font-size:25px;margin-bottom:10px}
+  .sec-head{margin-bottom:24px;gap:14px}
+  .sec-head .btn{padding:10px 18px;font-size:14.5px}
+  .lead{font-size:15.5px}
+  .pv-long{display:none}.pv-short{display:inline}
+  .preview{font-size:12px;padding:5px 10px}
+  /* hero */
+  .hero{padding:16px 0 44px}
+  .hero-art{height:330px}
+  .arch{border-radius:180px 180px 22px 22px}
+  .float-card{padding:9px 12px;font-size:12px;gap:9px;border-radius:14px}
+  .float-card b{font-size:13.5px}
+  .float-card .dot{width:32px;height:32px}
+  .thumbs img{width:26px;height:26px}
+  .fc2{bottom:70px;left:-4px}.fc1{bottom:12px;right:-4px}
+  .hero h1{font-size:34px;margin-bottom:12px}
+  .hero p.lead{font-size:16px;margin-bottom:22px}
+  .hero .cta{margin-bottom:24px;gap:10px}
+  .btn{padding:13px 20px;font-size:15.5px}
+  .fact{padding:10px 8px;text-align:center}
+  .fact b{font-size:14.5px}
+  .fact span{font-size:11.5px;line-height:1.5;display:block}
+  /* services: 2-up compact */
+  .grid-s{grid-template-columns:1fr 1fr;gap:10px}
+  .card{padding:16px 14px;gap:8px;border-radius:16px}
+  .card .ico{width:40px;height:40px;border-radius:12px}
+  .card .ico svg{width:21px;height:21px}
+  .card h3{font-size:15px;line-height:1.45}
+  .card p{display:none}
+  .card .more{font-size:12.5px}
+  /* about */
+  .portrait{aspect-ratio:1/1}
+  .about-grid{gap:22px}
+  .quote{font-size:16.5px;margin:14px 0}
+  .creds{grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 22px}
+  .cred{flex-direction:column;gap:6px;padding:12px}
+  .cred b{font-size:14px}
+  .cred span{font-size:12.5px}
+  /* before/after on home: 2 cases on phones */
+  .ba-home .ba-item:nth-child(3){display:none}
+  .grid-ba{gap:14px}
+  /* reviews */
+  .reviews-empty{padding:20px;gap:10px}
+  .reviews-empty .stars{font-size:20px}
+  .reviews-empty p{font-size:14.5px}
+  /* steps: compact rows */
+  .grid-st{gap:10px;margin-top:22px}
+  .st{display:grid;grid-template-columns:40px 1fr;column-gap:12px;padding:16px;border-radius:16px}
+  .st .n{grid-row:span 2;font-size:30px;margin:0}
+  .st h3{font-size:16.5px;margin:0}
+  .st p{font-size:14px;line-height:1.7}
+  .steps .cta{margin-top:22px}
+  /* location */
+  .map{min-height:170px;border-radius:16px}
+  .map .zone{width:150px;height:150px;margin:-75px 0 0 -75px}
+  .map .pin{font-size:13px;padding:6px 11px}
+  .map .map-cta{font-size:12.5px;padding:6px 13px;bottom:12px}
+  .loc-grid{gap:14px}
+  .info{padding:18px 16px;border-radius:16px}
+  .info h3{font-size:18px;margin-bottom:4px}
+  .row{padding:10px 0;font-size:15px}
+  .hours{font-size:14.5px}
+  .info .cta{margin-top:14px;gap:8px}
+  /* faq */
+  .faq-grid{gap:20px}
+  summary{padding:15px 16px;font-size:15px}
+  details p{padding:0 16px 16px;font-size:14.5px}
+  details{margin-bottom:8px;border-radius:14px}
+  /* inner page heroes */
+  .phero{padding:20px 0 34px}
+  .phero h1{font-size:30px;margin-bottom:10px}
+  .phero .lead{font-size:16px}
+  .phero .cta{margin-top:18px}
+  .phero-grid{gap:18px}
+  .phero-img{aspect-ratio:16/10;border-radius:16px}
+  .crumbs{font-size:12.5px;margin-bottom:8px}
+  /* service detail */
+  .two{gap:14px}
+  .box{padding:20px 16px;border-radius:16px}
+  .box h2{font-size:20px;margin-bottom:12px}
+  .checks li{margin-bottom:8px;font-size:15px}
+  .olist li{margin-bottom:12px;padding-inline-start:42px;font-size:15px}
+  .olist li::before{width:28px;height:28px;font-size:14px}
+  .dur{font-size:14.5px;padding:12px 14px}
+  .risk{padding:18px 16px}
+  .risk h2{font-size:19px}
+  .risk li{font-size:14.5px;margin-bottom:6px}
+  .other{gap:8px}
+  .other a{padding:8px 14px;font-size:14px}
+  .final .lead{margin-bottom:18px}
+  /* instagram */
+  .ig-grid{grid-template-columns:repeat(4,1fr);gap:6px}
+  .ig-grid a{border-radius:10px}
+  /* footer: compact, centered */
+  footer{padding:36px 0 90px;font-size:14px}
+  .f-grid{grid-template-columns:1fr;gap:20px;padding-bottom:22px;text-align:center}
+  .f-brand .brand{justify-content:center;text-align:right}
+  .soc{justify-content:center;margin-top:14px}
+  .f-svc{display:none}
+  .m-only{display:list-item}
+  footer h4{display:none}
+  .f-links ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px}
+  .f-links li{margin:0}
+  .f-contact ul{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px 16px}
+  .f-contact li{margin-bottom:6px}
+  .f-contact li:last-child{margin-bottom:0}
+  .f-bottom{flex-direction:column;align-items:center;gap:4px;padding-top:16px;text-align:center;font-size:12px}
+  .wa-float{width:52px;height:52px;bottom:16px;left:16px}
+}
